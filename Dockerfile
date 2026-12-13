@@ -1,5 +1,5 @@
 # End-of-life base image, on purpose
-FROM node:25-alpine
+FROM node:26-alpine
 WORKDIR /app
 COPY . .
 RUN npm install
