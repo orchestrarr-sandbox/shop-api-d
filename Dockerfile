@@ -1,5 +1,5 @@
-# End-of-life base image, on purpose
-FROM node:25-alpine
+# Node.js 26 (Lithium) is the newest LTS line
+FROM node:26-alpine
 WORKDIR /app
 COPY . .
 RUN npm install
